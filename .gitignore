@@ -1,8 +1,13 @@
-# Bu klasörü GitHub'a gönderme:
+# Virtual Environment (Do not push this folder to GitHub)
 venv/
 
-# Python'un çalışma sırasında oluşturduğu gereksiz dosyalar:
+# Python cache and temporary files generated during runtime
 __pycache__/
+*.py[cod]
+*$py.class
 
-# Eğer JSON dosyalarının da gitmesini istemiyorsan (isteğe bağlı):
+# Data files (Optional: Uncomment the line below to ignore JSON data)
 # *.json
+
+# IDE specific files (VS Code settings)
+.vscode/
