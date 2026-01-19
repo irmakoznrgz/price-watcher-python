@@ -1,0 +1,8 @@
+# Bu klasörü GitHub'a gönderme:
+venv/
+
+# Python'un çalışma sırasında oluşturduğu gereksiz dosyalar:
+__pycache__/
+
+# Eğer JSON dosyalarının da gitmesini istemiyorsan (isteğe bağlı):
+# *.json
