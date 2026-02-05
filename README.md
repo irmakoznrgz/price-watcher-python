@@ -21,7 +21,7 @@ A Python-based web scraping and data analysis tool that extracts information for
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/yourusername/price-watcher.git](https://github.com/yourusername/price-watcher.git)
+    git clone [https://github.com/irmakoznrgz/price-watcher.git](https://github.com/irmakoznrgz/price-watcher.git)
     cd price-watcher
     ```
 
